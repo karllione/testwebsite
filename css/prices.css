@@ -1,0 +1,254 @@
+.prices {
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    padding: 100px 0;
+}
+
+.glass-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(30px);
+    z-index: 1;
+    opacity: 0.4;
+
+    pointer-events: none;
+}
+
+.circle-1 {
+    width: 150px;
+    height: 150px;
+    background: #c97fee;
+    top: 5%;
+    left: -50px;
+}
+
+.circle-2 {
+    width: 200px;      
+    height: 200px;
+    background: #8b51ff;
+    bottom: 10%;
+    right: -80px;
+}
+
+.circle-3 {
+    width: 120px;       
+    height: 120px;
+    background: #ffa6ed;
+    top: 30%;
+    right: 10%;
+}
+
+.loader-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.loader-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    width: 100%;
+}
+
+.loader-paw {
+    font-size: 50px;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    display: inline-block;
+    
+    animation: paw-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes paw-pulse {
+    0% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 0px rgba(159, 81, 181, 0));
+    }
+    50% {
+        transform: scale(1.2);
+        filter: drop-shadow(0 0 15px rgba(242, 212, 255, 0.5));
+    }
+    100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 15px rgba(181, 109, 150, 0));
+    }
+}
+
+.loader-wrapper p {
+    font-family: var(--header-font);
+    font-size: 14px;
+    color: var(--primary-color-dark);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    animation: text-fade 1.5s infinite;
+}
+
+@keyframes text-fade {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}
+
+.services-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f9fbf9; /* Легкий фоновый цвет страницы */
+}
+
+.services-page .prices {
+    padding: 100px 0; /* Расстояние сверху и снизу */
+    flex: 1;
+}
+
+.services-page .prices__container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.services-page .prices__title {
+    font-family:var(--header-font);
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #333;
+}
+
+.services-page .accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Расстояние между карточками категорий */
+}
+
+.services-page .accordion__item {
+    background: #fff;
+    border-radius: 15px; /* Скругление категории */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+.services-page .accordion__header {
+    width: 100%;
+    padding: 25px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    outline: none;
+}
+
+.services-page .category-name {
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    color: #444;
+}
+
+.services-page .icon-box {
+    width: 40px;
+    height: 40px;
+    background: #f0f0f0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease;
+}
+
+.services-page .accordion__item.active .icon-box {
+    transform: rotate(180deg);
+    background: #51b56d; /* Твой основной зеленый */
+    color: #fff;
+}
+
+.services-page .accordion__content {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.services-page .accordion__body {
+    padding: 0 35px 35px 35px;
+}
+
+.services-page .category-description {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.services-page .price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    background: #f8fbf9;
+    border-radius: 20px; /* Скругление содержания */
+    transition: background 0.3s;
+}
+
+.services-page .price-row:hover {
+    background: #eff7f1;
+}
+
+.services-page .service-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Точки между названием и ценой */
+.services-page .price-divider {
+    flex: 1;
+    border-bottom: 2px dotted #ddd;
+    margin: 0 15px;
+}
+
+.services-page .service-price {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    color: #51b56d;
+    white-space: nowrap;
+}
+
+@media screen and (min-width: 768px) {
+    .glass-circle {
+    filter: blur(50px); /* Мягкие края кругов */
+    }
+
+    .circle-1 {
+        width: 300px;
+        height: 300px;
+        top: 20%;
+        left: -100px;
+    }
+
+    .circle-2 {
+        width: 400px;
+        height: 400px;
+        bottom: 5%;
+        right: -150px;
+    }
+
+    .circle-3 {
+        width: 250px;
+        height: 250px;
+        top: 40%;
+        right: 20%;
+    }
+}

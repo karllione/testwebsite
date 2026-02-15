@@ -1,0 +1,217 @@
+.doctors-section {
+    padding: 80px 0;
+    background-color: rgb(251, 244, 255);
+    position: relative;
+    overflow: hidden; 
+}
+
+.doctors__container {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.doctors__title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    font-family: var(--header-font);
+}
+
+.mySwiper {
+    width: 100%;
+    padding-bottom: 120px !important;
+    overflow: hidden;
+}
+
+.swiper-wrapper {
+    display: flex;
+    align-items: center; 
+}
+
+.doctors-section .swiper-slide {
+    width: 350px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    display: flex !important; 
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    backdrop-filter: blur(10px);
+    border-radius: 2em;
+    padding: 3rem 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+}
+
+.swiper-slide:not(.swiper-slide-active) {
+    opacity: 0.5;
+    transform: scale(0.9);
+}
+
+.card__image {
+    margin: 0 0 2rem 0; 
+    width: 150px; 
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+    padding: 5px;
+    flex-shrink: 0;
+}
+
+.card__image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card__content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card__title {
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: var(--header-font);
+    color: var(--primary-color-dark);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card__name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    font-family: var(--body-font);
+    text-align: center;
+    margin: 0.5rem 0;
+    line-height: 1.2;
+}
+
+.card__text {
+    text-align: center;
+    font-size: 1rem;
+    margin: 1em 0;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card__btn {
+    margin-top: auto;
+    display: inline-block; 
+    padding: 0.8rem 2rem;
+    background-color: var(--primary-color);
+    font-family: var(--body-font);
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 12px;
+    border: none;
+    transition: all .6s ease;
+}
+
+.card__btn:hover {
+    background-color: var(--text-light);
+    transform: translateY(-3px);
+}
+
+/* Пагинация */
+.swiper-pagination-bullet-active {
+    background: var(--primary-color) !important;
+    width: 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.swiper-pagination-bullet {
+    background: #ccc;
+    opacity: 1;
+}
+
+.swiper-pagination {
+    bottom: 120px !important; /* Подняли чуть выше, как ты просила */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+@media (max-width: 768px) {
+    .doctors__container {
+        max-width: 1200px;
+        margin: 0 auto;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .mySwiper {
+        overflow: hidden !important;
+    }
+
+    .swiper-slide {
+        width: 370px !important;
+    }
+
+    .swiper-slide:not(.swiper-slide-active):not(.swiper-slide-next):not(.swiper-slide-prev) {
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s, visibility 0.3s;
+    }
+
+    /* Стрелки выносим максимально по краям контейнера */
+    .swiper-button-prev {
+        left: 5px !important;
+    }
+    .swiper-button-next {
+        right: 5px !important;
+    }
+
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    color: var(--primary-color-dark) !important;
+    top: 50% !important;
+    transform: translateY(-50%);
+    width: 50px !important;
+    height: 50px !important;
+    margin-top: -30px;
+}
+
+.swiper-button-prev {
+    left: -10px !important;
+}
+
+.swiper-button-next {
+    right: -10px !important;
+}
+
+@media (max-width: 1250px) {
+    .swiper-button-prev { left: 0 !important; }
+    .swiper-button-next { right: 0 !important; }
+}
+
+.swiper-button-next:hover svg { transform: translateX(5px); }
+.swiper-button-prev:hover svg { transform: translateX(-5px); }
+
+/* Пагинация */
+.swiper-pagination {
+    bottom: 50px !important; /* Опускаем вниз под карточки */
+}

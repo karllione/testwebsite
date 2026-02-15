@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ветеринарная клиника "Сойка"</title>
+
+    <!-- Стили CSS -->
+    <link rel="stylesheet" href="../css/styles.css" >
+    <link rel="stylesheet" href="../css/prices.css" >
+
+    <!-- Шрифты GOOGLE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap"
+    rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+         <div class="nav__container">
+            <div class="nav__logo">
+                <a href="../index.html#home">
+                    <img src="../assets/img/soyka_white_logo.png" alt="Логотип" />
+                </a>
+            </div>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="../index.html#home">Главная</a></li>
+                <li><a href="../index.html#about">О нас</a></li>
+                <li><a href="../index.html#services">Услуги</a></li>
+                <li><a href="../index.html#doctors">Врачи</a></li>
+                <li><a href="../index.html#">Отзывы</a></li>
+                <li><a href="services.html">Цены</a></li>
+            </ul>
+            <div class="nav__btns">
+                <button class="btn sign__up">Контакты</button>
+            </div>
+            <div class="nav__toggle" id="menu-btn">
+                <span>
+                    <i class="ri-menu-line"></i>
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="services-page">
+        <section class="prices" id="prices">
+            <!-- Фоновые круги -->
+            <div class="glass-circle circle-1"></div>
+            <div class="glass-circle circle-2"></div>
+            <div class="glass-circle circle-3"></div>
+
+            <div class="prices__container">
+                <h1 class="prices__title">Наши услуги и цены</h1>
+
+                <div class="accordion" id="dynamic-accordion">
+                    <div id="price-loader" class="loader-wrapper">
+                        <i class="fas fa-paw loader-paw"></i>
+                        <p>Обновляем прайс-лист..</p>
+                    </div>  
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- Секция Подвал (Footer) -->
+    <footer>
+        <div class="container">
+            <div class="wrapper">
+                <div class="footer-col">
+                    <a href="../index.html#home">
+                        <img src="../assets/img/soyka_footer_logo.png" class="logo">
+                    </a>
+                    <p class="description">
+                        Забота, которой доверяют хвостики.
+                    </p>
+                    <ul class="socials">
+                        <li>
+                            <a data-social="VK" style="--accent-color: #416aff;" href="https://vk.com/soykavet">
+                                <i class="fa-brands fa-vk"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a data-social="WhatsApp" style="--accent-color: #41ff57;" href="tel:+79916479292">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- ДОБАВИТЬ ССЫЛКИ НА ДРУГИЕ РАЗДЕЛЫ ОБЯЗАТЕЛЬНО!!! -->
+                <div class="footer-col">
+                    <h4>Информация</h4>
+                    <ul class="links">
+                        <li>
+                            <a href="services.html">Цены</a>
+                        </li>
+                        <li>
+                            <a href="#">Отзывы</a>
+                        </li>
+                        <li>
+                            <a href="#">Статьи</a>
+                        </li>
+                        <li>
+                            <a href="#">Политика конфиденциальности</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Пациентам</h4>
+                    <ul class="links">
+                        <li>
+                            <a href="#">Записаться на прием</a>
+                        </li>
+                        <li>
+                            <a href="#">Частые вопросы</a>
+                        </li>
+                        <li>
+                            <a href="#">Как добраться</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul class="info">
+                        <li>
+                            <span><i class="fa-regular fa-clock"></i></span>
+                            <p>
+                                Пн - Вс / 9:00-21:00
+                            </p>
+                        </li>
+                        <li>
+                            <span><i class="fa-solid fa-phone"></i></span>
+                            <p>
+                                <a href="tel:+79916479292">+7 (991) 647-92-92</a>
+                            </p>
+                        </li>
+                        <li>
+                            <span><i class="fa-solid fa-location-dot"></i></span>
+                            <p>
+                                МО, городской округ Одинцово, посёлок ВНИИССОК, 7
+                            </p>
+                        </li>
+                        <li>
+                            <span><i class="fa-solid fa-at"></i></span>
+                            <p>
+                                <a href="mailto:info@soyka.ru">info@soyka.ru</a>
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bar">    
+                <p>© Ветеринарная клиника "Сойка". Все права защищены.
+                Внимание! Сайт не является публичным договором оферты.
+                Перед обращением уточняйте стоимость услуг по телефону.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="../main.js"></script>
+    <script src="../js/prices.js"></script>
+</body>
+</html>

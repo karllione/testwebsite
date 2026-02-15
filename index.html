@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ветеринарная клиника "Сойка"</title>
+
+    <!-- Стили CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/team.css" />
+
+    <!-- Шрифты GOOGLE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"/>
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap"
+    rel="stylesheet">
+</head>
+<body>
+
+    <!-- Навигационная секция -->
+    <nav>
+         <div class="nav__container">
+            <div class="nav__logo">
+                <a href="#home">
+                    <img src="assets/img/soyka_white_logo.png" alt="Логотип" />
+                </a>
+            </div>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#doctors">Врачи</a></li>
+                <li><a href="#">Отзывы</a></li>
+                <li><a href="html/services.html">Цены</a></li>
+            </ul>
+            <div class="nav__btns">
+                <button class="btn sign__up">Контакты</button>
+            </div>
+            <div class="nav__toggle" id="menu-btn">
+                <span>
+                    <i class="ri-menu-line"></i>
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Секция шапки (Header) -->
+    <header class="header__container" id="home">
+        <div class="header__image">
+            <img src="assets/img/hero.png" class="cat-and-dog" alt="Кошка и собака"/>
+        </div>
+        <div class="header__content">
+            <h3>
+                <img src="assets/img/yandex_logo.svg" class="icon" alt="Рейтинг">
+                5.0 звёзд по версии Яндекса
+            </h3>
+            <h1><span>ЭКСПЕРТНАЯ </span>ВЕТЕРИНАРИЯ ДЛЯ РАЗНЫХ СЛУЧАЕВ</h1>
+            <h2>Занимаемся <span class="multiple-text"></span></h2>
+            <p>
+                Ставим на лапы там, где другие сдаются. Собственная лаборатория,
+                консилиум врачей и ведение пациента до результата. Принимаем с 9:00 до 21:00.
+            </p>
+            <!-- Информационная форма -->
+            <form action="/">
+                <div class="input__row">
+                    <div class="input__group">
+                        <h5>Дата</h5>
+                        <div>
+                            <span><i class="ri-calendar-2-line"></i></span>
+                            <input type="text" placeholder="Введите дату"/>
+                        </div>
+                    </div>
+
+                    <div class="input__group">
+                        <h5>Время</h5>
+                        <div>
+                            <span><i class="ri-time-line"></i></span>
+                            <input type="text" placeholder="Введите время"/>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit">Записаться</button>
+            </form>
+        </div>
+    </header>
+
+    <!-- Секция О нас (About) -->
+    <section class="about section" id="about">
+            <span class="section__subtitle">Немного о том</span>
+            <h2 class="section__title">Чем мы занимаемся</h2>
+
+            <div class="about__container container grid">
+                <img src="assets/img/about_us_test.jpg" alt="" class="about__img">
+
+                <div class="about__data">
+                    <p class="about__description">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+                        when an unknown printer took a galley of type and scrambled it to make a type
+                        specimen book. It has survived not only five centuries,
+                        but also the leap into electronic typesetting, remaining essentially unchanged.
+                    </p>
+
+                    <div class="about__info">
+                        <div class="about__box">
+                            <i class="ri-nurse-line about__icon"></i>
+                            <h3 class="about__title">Эксперты</h3>
+                            <span class="about__subtitle">10+ лет опыта врачей</span>
+                        </div>
+
+                        <div class="about__box">
+                            <i class="ri-microscope-line about__icon"></i>
+                            <h3 class="about__title">Оборудование</h3>
+                            <span class="about__subtitle">15+ видов диагностики</span>
+                        </div>
+
+                        <div class="about__box">
+                            <i class="ri-hand-heart-line about__icon"></i>
+                            <h3 class="about__title">Подход</h3>
+                            <span class="about__subtitle">100% индивидуально</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+    </section>
+
+    <!-- Секция Услуги (Services) -->
+    <section class="services" id="services">
+       <h2 class="services__heading">Профессиональная помощь и уход</h2>
+       <p class="services__subtitle">Ключевые услуги и экспертная диагностика для ваших питомцев</p>
+       <div class="services__container">
+
+        <div class="services__card">
+            <i class="ri-scissors-fill"></i>
+            <h4>Гигиенический уход</h4>
+            <p>Бережная стрижка когтей для комфорта и здоровья лап вашего питомца.</p>
+        </div>
+        <div class="services__card">
+            <i class="ri-syringe-fill"></i>
+            <h4>Вакцинация</h4>
+            <p>Надежная защита от опасных инфекций с использованием проверенных препаратов.</p>
+        </div>
+        <div class="services__card">
+            <i class="ri-heart-pulse-fill"></i>
+            <h4>Предоперационный чек-ап</h4>
+            <p>Комплексная проверка здоровья для исключения рисков перед хирургическим вмешательством.</p>
+        </div>
+        <div class="services__card">
+            <i class="ri-stethoscope-line"></i>
+            <h4>Узкие специалисты</h4>
+            <p>Экспертные консультации: от невролога и ортопеда до гастроэнтеролога и орнитолога.</p>
+        </div>
+        <div class="services__card">
+            <i class="ri-lungs-fill"></i>
+            <h4>Цифровой рентген</h4>
+            <p>Высокоточная мгновенная диагностика патологий костей и внутренних органов.</p>
+        </div>
+        <div class="services__card">
+            <i class="ri-dossier-line"></i>
+            <h4>Стерилизация и кастрация</h4>
+            <p>Плановые операции под контролем анестезиолога для здоровья и долголетия.</p>
+        </div>
+       </div>
+       <div class="services__footer">
+            <p class="services__footer-text">Не нашли нужную услугу? Ознакомьтесь с полным перечнем направлений или запишитесь на консультацию</p>
+            <a href="html/services.html" class="services__btn">Смотреть все услуги</a>
+       </div>
+    </section>
+
+    <!-- Секция Врачи (Doctors) -->
+    <section class="doctors-section" id="doctors">
+        <div class="doctors__container">
+            <h2 class="doctors__title">Наши врачи</h2>
+
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+
+                    <div class="card swiper-slide">
+                        <div class="card__image">
+                            <img src="assets/img/vets/vet_1.png" alt="card image1">
+                        </div>
+
+                        <div class="card__content">
+                            <span class="card__title">Web Designer</span>
+                            <span class="card__name">Vanessa Martinez</span>
+                            <p class="card__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit veritatis labore provident non tempora odio est sunt, ipsum</p>
+                            <button class="card__btn">Знакомство</button>
+                        </div>
+                    </div>
+
+                    <div class="card swiper-slide">
+                        <div class="card__image">
+                            <img src="assets/img/vets/vet_2.png" alt="card image1">
+                        </div>
+
+                        <div class="card__content">
+                            <span class="card__title">Web Designer</span>
+                            <span class="card__name">Vanessa Martinez</span>
+                            <p class="card__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit veritatis labore provident non tempora odio est sunt, ipsum</p>
+                            <button class="card__btn">Знакомство</button>
+                        </div>
+                    </div>
+
+                    <div class="card swiper-slide">
+                        <div class="card__image">
+                            <img src="assets/img/vets/vet_3.png" alt="card image1">
+                        </div>
+
+                        <div class="card__content">
+                            <span class="card__title">Web Designer</span>
+                            <span class="card__name">Vanessa Martinez</span>
+                            <p class="card__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit veritatis labore provident non tempora odio est sunt, ipsum</p>
+                            <button class="card__btn">Знакомство</button>
+                        </div>
+                    </div>
+
+                    <div class="card swiper-slide">
+                        <div class="card__image">
+                            <img src="assets/img/vets/vet_4.png" alt="card image1">
+                        </div>
+
+                        <div class="card__content">
+                            <span class="card__title">Web Designer</span>
+                            <span class="card__name">Vanessa Martinez</span>
+                            <p class="card__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit veritatis labore provident non tempora odio est sunt, ipsum</p>
+                            <button class="card__btn">Знакомство</button>
+                        </div>
+                    </div>
+
+                    <div class="card swiper-slide">
+                        <div class="card__image">
+                            <img src="assets/img/vets/vet_4.png" alt="card image1">
+                        </div>
+
+                        <div class="card__content">
+                            <span class="card__title">Web Designer</span>
+                            <span class="card__name">Vanessa Martinez</span>
+                            <p class="card__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit veritatis labore provident non tempora odio est sunt, ipsum</p>
+                            <button class="card__btn">Знакомство</button>
+                        </div>
+                    </div>
+
+                    <div class="card swiper-slide">
+                        <div class="card__image">
+                            <img src="assets/img/vets/vet_4.png" alt="card image1">
+                        </div>
+
+                        <div class="card__content">
+                            <span class="card__title">Web Designer</span>
+                            <span class="card__name">Vanessa Martinez</span>
+                            <p class="card__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit veritatis labore provident non tempora odio est sunt, ipsum</p>
+                            <button class="card__btn">Знакомство</button>
+                        </div>
+                    </div>
+
+                    <div class="card swiper-slide">
+                        <div class="card__image">
+                            <img src="assets/img/vets/vet_4.png" alt="card image1">
+                        </div>
+
+                        <div class="card__content">
+                            <span class="card__title">Web Designer</span>
+                            <span class="card__name">Vanessa Martinez</span>
+                            <p class="card__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit veritatis labore provident non tempora odio est sunt, ipsum</p>
+                            <button class="card__btn">Знакомство</button>
+                        </div>
+                    </div>
+
+                    <div class="card swiper-slide">
+                        <div class="card__image">
+                            <img src="assets/img/vets/vet_4.png" alt="card image1">
+                        </div>
+
+                        <div class="card__content">
+                            <span class="card__title">Web Designer</span>
+                            <span class="card__name">Vanessa Martinez</span>
+                            <p class="card__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit veritatis labore provident non tempora odio est sunt, ipsum</p>
+                            <button class="card__btn">Знакомство</button>
+                        </div>
+                    </div>
+
+                    <div class="card swiper-slide">
+                        <div class="card__image">
+                            <img src="assets/img/vets/vet_4.png" alt="card image1">
+                        </div>
+
+                        <div class="card__content">
+                            <span class="card__title">Web Designer</span>
+                            <span class="card__name">Vanessa Martinez</span>
+                            <p class="card__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit veritatis labore provident non tempora odio est sunt, ipsum</p>
+                            <button class="card__btn">Знакомство</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-button-prev">
+            </div>
+            <div class="swiper-button-next">
+            </div>
+            <div class="swiper-pagination"></div>
+
+        </div>
+    </section>
+
+    <!-- Секция Цены (Prices) -->
+    <section class="prices__container">
+
+    </section>
+
+    <!-- Секция Акции -->
+    <section class="acii">
+
+    </section>
+
+    <!-- Секция Призыв (CTA) -->
+    <section class="cta__container">
+
+    </section>
+
+    <!-- Секция Подвал (Footer) -->
+    <footer>
+        <div class="container">
+            <div class="wrapper">
+                <div class="footer-col">
+                    <a href="#home">
+                        <img src="assets/img/soyka_footer_logo.png" class="logo">
+                    </a>
+                    <p class="description">
+                        Забота, которой доверяют хвостики.
+                    </p>
+                    <ul class="socials">
+                        <li>
+                            <a data-social="VK" style="--accent-color: #416aff;" href="https://vk.com/soykavet">
+                                <i class="fa-brands fa-vk"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a data-social="WhatsApp" style="--accent-color: #41ff57;" href="tel:+79916479292">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Информация</h4>
+                    <ul class="links">
+                        <li>
+                            <a href="html\services.html">Цены</a>
+                        </li>
+                        <li>
+                            <a href="#">Отзывы</a>
+                        </li>
+                        <li>
+                            <a href="#">Статьи</a>
+                        </li>
+                        <li>
+                            <a href="#">Политика конфиденциальности</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Пациентам</h4>
+                    <ul class="links">
+                        <li>
+                            <a href="#">Записаться на прием</a>
+                        </li>
+                        <li>
+                            <a href="#">Частые вопросы</a>
+                        </li>
+                        <li>
+                            <a href="#">Как добраться</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul class="info">
+                        <li>
+                            <span><i class="fa-regular fa-clock"></i></span>
+                            <p>
+                                Пн - Вс / 9:00-21:00
+                            </p>
+                        </li>
+                        <li>
+                            <span><i class="fa-solid fa-phone"></i></span>
+                            <p>
+                                <a href="tel:+79916479292">+7 (991) 647-92-92</a>
+                            </p>
+                        </li>
+                        <li>
+                            <span><i class="fa-solid fa-location-dot"></i></span>
+                            <p>
+                                Город Москва
+                            </p>
+                        </li>
+                        <li>
+                            <span><i class="fa-solid fa-at"></i></span>
+                            <p>
+                                <a href="mailto:info@soyka.ru">info@soyka.ru</a>
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bar">    
+                <p>© Ветеринарная клиника "Сойка". Все права защищены.
+                Внимание! Сайт не является публичным договором оферты.
+                Перед обращением уточняйте стоимость услуг по телефону.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+    <script src="js/doctors.js"></script>
+</body>
+</html>
